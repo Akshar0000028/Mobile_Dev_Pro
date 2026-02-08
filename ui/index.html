@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MobileDevPro - AI-Powered Mobile Development Agent</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LANDING PAGE -->
+  <div id="landing-page" class="landing-page">
+    
+    <!-- Animated Background -->
+    <div class="cyber-grid"></div>
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+    
+    <!-- Noise Texture Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="landing-nav">
+      <div class="nav-content">
+        <div class="brand">
+          <div class="brand-icon">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <div class="icon-glow"></div>
+          </div>
+          <span class="brand-text">
+            <span class="mobile">MOBILE</span>
+            <span class="dev">DEV</span>
+            <span class="pro">PRO</span>
+          </span>
+        </div>
+        
+        <div class="nav-links">
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#showcase" class="nav-link">Showcase</a>
+          <a href="#docs" class="nav-link">Docs</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        
+        <!-- Badge -->
+        <div class="hero-badge" data-aos="fade-down">
+          <div class="badge-glow"></div>
+          <i class="fa-solid fa-bolt"></i>
+          <span>AI-POWERED MOBILE CODE GENERATION</span>
+        </div>
+
+        <!-- Main Title -->
+        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+          <span class="title-line-1">BUILD MOBILE APPS</span>
+          <span class="title-line-2">AT THE SPEED</span>
+          <span class="title-line-3">OF <span class="highlight">THOUGHT</span></span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+          Your AI-powered coding companion for Flutter, React Native, and native mobile development.
+          <br/>Generate production-ready code, fix bugs instantly, and optimize performance with cutting-edge AI.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero-cta" data-aos="fade-up" data-aos-delay="300">
+          <button class="btn-primary" onclick="enterAgent()">
+            <span class="btn-text">GET STARTED</span>
+            <div class="btn-glow"></div>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <button class="btn-secondary">
+            <i class="fa-brands fa-github"></i>
+            <span>View on GitHub</span>
+          </button>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+          <div class="stat-card">
+            <div class="stat-number">50K+</div>
+            <div class="stat-label">Apps Built</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-card">
+            <div class="stat-number">99.8%</div>
+            <div class="stat-label">Accuracy</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-card">
+            <div class="stat-number">3.2s</div>
+            <div class="stat-label">Avg Response</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Code Preview -->
+      <div class="hero-code-preview" data-aos="zoom-in" data-aos-delay="500">
+        <div class="code-window">
+          <div class="window-header">
+            <div class="window-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="window-title">main.dart</div>
+            <div class="window-lang">Flutter</div>
+          </div>
+          <div class="code-content">
+            <pre><code><span class="keyword">class</span> <span class="class-name">LoginScreen</span> <span class="keyword">extends</span> <span class="class-name">StatelessWidget</span> {
+  <span class="annotation">@override</span>
+  <span class="class-name">Widget</span> <span class="function">build</span>(<span class="class-name">BuildContext</span> context) {
+    <span class="keyword">return</span> <span class="class-name">Scaffold</span>(
+      body: <span class="class-name">Center</span>(
+        child: <span class="class-name">Column</span>(
+          children: [
+            <span class="class-name">TextField</span>(<span class="comment">// Email input</span>),
+            <span class="class-name">ElevatedButton</span>(<span class="comment">// Login button</span>),
+          ],
+        ),
+      ),
+    );
+  }
+}</code></pre>
+          </div>
+          <div class="code-ai-badge">
+            <i class="fa-solid fa-sparkles"></i>
+            <span>AI Generated in 2.1s</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <div class="section-header">
+        <h2 class="section-title">POWERED BY ADVANCED AI</h2>
+        <p class="section-subtitle">Everything you need to build mobile apps faster</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card" data-aos="flip-left" data-aos-delay="100">
+          <div class="feature-icon flutter">
+            <i class="fa-brands fa-flutter"></i>
+          </div>
+          <h3>Flutter Development</h3>
+          <p>Generate complete Flutter widgets, state management, and navigation with perfect Dart syntax</p>
+        </div>
+
+        <div class="feature-card" data-aos="flip-left" data-aos-delay="200">
+          <div class="feature-icon react">
+            <i class="fa-brands fa-react"></i>
+          </div>
+          <h3>React Native</h3>
+          <p>Build cross-platform components with hooks, context, and native modules integration</p>
+        </div>
+
+        <div class="feature-card" data-aos="flip-left" data-aos-delay="300">
+          <div class="feature-icon native">
+            <i class="fa-brands fa-android"></i>
+          </div>
+          <h3>Native Development</h3>
+          <p>Kotlin and Swift code generation for Android and iOS with platform-specific optimizations</p>
+        </div>
+
+        <div class="feature-card" data-aos="flip-left" data-aos-delay="100">
+          <div class="feature-icon debug">
+            <i class="fa-solid fa-bug"></i>
+          </div>
+          <h3>Instant Bug Fixes</h3>
+          <p>AI-powered debugging that identifies and fixes errors in your mobile codebase instantly</p>
+        </div>
+
+        <div class="feature-card" data-aos="flip-left" data-aos-delay="200">
+          <div class="feature-icon optimize">
+            <i class="fa-solid fa-gauge-high"></i>
+          </div>
+          <h3>Performance Optimization</h3>
+          <p>Automatic code optimization for faster load times, reduced memory usage, and smooth animations</p>
+        </div>
+
+        <div class="feature-card" data-aos="flip-left" data-aos-delay="300">
+          <div class="feature-icon ui">
+            <i class="fa-solid fa-palette"></i>
+          </div>
+          <h3>UI/UX Generation</h3>
+          <p>Create beautiful, responsive mobile interfaces with Material Design and Cupertino components</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="landing-footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="brand-icon">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+          </div>
+          <span class="brand-text">
+            <span class="mobile">MOBILE</span>
+            <span class="dev">DEV</span>
+            <span class="pro">PRO</span>
+          </span>
+        </div>
+        <p class="footer-tagline">AI-Powered Mobile Development at Your Fingertips</p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 MobileDevPro. All rights reserved.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-discord"></i></a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- AGENT INTERFACE -->
+  <div id="agent-interface" class="agent-interface" style="display: none;">
+    
+    <!-- Background Effects -->
+    <div class="agent-bg-grid"></div>
+    <div class="agent-orb agent-orb-1"></div>
+    <div class="agent-orb agent-orb-2"></div>
+
+    <!-- Top Navigation Bar -->
+    <nav class="agent-nav">
+      <div class="agent-nav-content">
+        <div class="brand-small" onclick="exitAgent()">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+          <span>MOBILEDEVPRO</span>
+        </div>
+        
+        <div class="agent-status" id="status">
+          <div class="status-pulse"></div>
+          <span class="status-text">SYSTEM READY</span>
+        </div>
+
+        <button class="btn-exit" onclick="exitAgent()">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>EXIT</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Agent Container -->
+    <div class="agent-container">
+      
+      <!-- Control Panel -->
+      <div class="control-panel">
+        <div class="panel-header">
+          <h3>
+            <i class="fa-solid fa-sliders"></i>
+            CONFIGURATION
+          </h3>
+        </div>
+
+        <div class="control-group">
+          <label class="control-label">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            AGENT MODE
+          </label>
+          <select id="mode" class="control-select">
+            <option value="auto">✨ Auto-Detect Intent</option>
+            <option value="generate">⚡ Generate Code</option>
+            <option value="fix">🛠️ Fix & Debug</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label class="control-label">
+            <i class="fa-solid fa-layer-group"></i>
+            FRAMEWORK
+          </label>
+          <select class="control-select">
+            <option value="flutter">Flutter (Dart)</option>
+            <option value="react-native">React Native</option>
+            <option value="kotlin">Kotlin (Android)</option>
+            <option value="swift">Swift (iOS)</option>
+          </select>
+        </div>
+
+        <div class="control-stats">
+          <div class="mini-stat">
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <div class="mini-stat-value" id="response-time">--</div>
+              <div class="mini-stat-label">Response Time</div>
+            </div>
+          </div>
+          <div class="mini-stat">
+            <i class="fa-solid fa-code"></i>
+            <div>
+              <div class="mini-stat-value" id="lines-generated">--</div>
+              <div class="mini-stat-label">Lines Generated</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-footer">
+          <button class="btn-clear" onclick="clearAll()">
+            <i class="fa-solid fa-trash"></i>
+            CLEAR ALL
+          </button>
+        </div>
+      </div>
+
+      <!-- Code Editor Section -->
+      <div class="editor-section">
+        
+        <!-- Input Editor -->
+        <div class="editor-panel input-panel">
+          <div class="editor-header">
+            <div class="editor-title">
+              <i class="fa-solid fa-terminal"></i>
+              <span>INPUT PROMPT</span>
+            </div>
+            <div class="editor-actions">
+              <button class="icon-btn" onclick="pasteCode()">
+                <i class="fa-solid fa-paste"></i>
+              </button>
+              <button class="icon-btn" onclick="clearInput()">
+                <i class="fa-solid fa-eraser"></i>
+              </button>
+            </div>
+          </div>
+          <div class="editor-body">
+            <textarea 
+              id="input" 
+              class="code-input"
+              placeholder="// Describe what you want to build or paste code to fix...
+
+Example prompts:
+→ Create a Flutter login screen with email validation
+→ Build a React Native card component with animations  
+→ Fix async/await error in my API call
+→ Generate a Kotlin RecyclerView adapter
+→ Optimize this widget for better performance"
+            ></textarea>
+          </div>
+          <div class="editor-footer">
+            <div class="editor-info">
+              <i class="fa-solid fa-lightbulb"></i>
+              <span>Pro Tip: Be specific about requirements for best results</span>
+            </div>
+            <button class="btn-generate" onclick="runAgent()">
+              <i class="fa-solid fa-rocket"></i>
+              <span>GENERATE</span>
+              <div class="btn-generate-glow"></div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Output Editor -->
+        <div class="editor-panel output-panel">
+          <div class="editor-header">
+            <div class="editor-title">
+              <i class="fa-solid fa-code"></i>
+              <span>GENERATED OUTPUT</span>
+            </div>
+            <div class="editor-actions">
+              <button class="icon-btn" onclick="copyOutput()">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+              <button class="icon-btn" onclick="downloadCode()">
+                <i class="fa-solid fa-download"></i>
+              </button>
+              <button class="icon-btn">
+                <i class="fa-solid fa-expand"></i>
+              </button>
+            </div>
+          </div>
+          <div class="editor-body">
+            <div class="code-output-container">
+              <pre id="output" class="code-output"><code>// Your AI-generated code will appear here...
+
+// MobileDevPro is ready to help you build amazing mobile apps!
+
+// Example Output:
+class WelcomeScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('Welcome to MobileDevPro'),
+      ),
+      body: Center(
+        child: Text('AI-powered mobile development'),
+      ),
+    );
+  }
+}</code></pre>
+            </div>
+          </div>
+          <div class="editor-footer">
+            <div class="validation-badge" id="validation-badge">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Ready to generate</span>
+            </div>
+            <div class="output-stats">
+              <span class="stat-item">
+                <i class="fa-solid fa-file-code"></i>
+                <span id="file-type">--</span>
+              </span>
+              <span class="stat-item">
+                <i class="fa-solid fa-text-height"></i>
+                <span id="line-count">-- lines</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

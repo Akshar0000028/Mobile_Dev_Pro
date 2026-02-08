@@ -1,0 +1,29 @@
+# ---------- Core AI & Agents ----------
+langchain>=0.1.16
+langgraph>=0.0.40
+openai>=1.12.0
+tiktoken>=0.6.0
+
+# ---------- MCP & Tooling ----------
+fastapi>=0.110.0
+uvicorn>=0.29.0
+pydantic>=2.6.0
+
+# ---------- UI ----------
+streamlit>=1.32.0
+
+# ---------- Utilities ----------
+python-dotenv>=1.0.1
+loguru>=0.7.2
+rich>=13.7.1
+
+# ---------- Code Analysis Helpers ----------
+black>=24.2.0
+ruff>=0.3.3
+
+# ---------- Testing ----------
+pytest>=8.0.2
+
+# ---------- Optional (Local Models) ----------
+# transformers>=4.38.0
+# torch>=2.2.0
